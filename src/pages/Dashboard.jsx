@@ -19,6 +19,10 @@ const Dashboard = () => {
                     <p className="card-desc">Manage student records with a sleek interface.</p>
                 </Link>
             </div>
+
+            <footer className="dashboard-footer">
+                <p>Developed by KINNERANAVEEN - 99220040288</p>
+            </footer>
         </div>
     );
 };
